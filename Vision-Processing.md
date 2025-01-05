@@ -1,0 +1,1 @@
+Vision System hardware: `https://limelightvision.io/products/limelight-3`
