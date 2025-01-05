@@ -9,3 +9,6 @@ https://docs.github.com/en/communities/documenting-your-project-with-wikis/about
 ### Introductory Software documentation
 https://docs.wpilib.org/en/stable/docs/software/basic-programming/index.html
 
+### Useful example projects
+https://docs.wpilib.org/en/stable/docs/software/examples-tutorials/wpilib-examples.html
+
