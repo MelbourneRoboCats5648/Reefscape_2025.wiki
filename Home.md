@@ -3,7 +3,7 @@ Welcome to the Reefscape_2025 wiki!
 Feel free to use this wiki to write up information that might be useful to other team members :)
 
 Helpful resource on using wiki:
-`https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis`
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
 
 
 ### Introductory Software documentation
