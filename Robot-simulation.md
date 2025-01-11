@@ -26,4 +26,5 @@
 * [SimpleDifferentialDriveSimulation](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/examples/SimpleDifferentialDriveSimulation) (for differential drive, not really useful for us)
 
 ### Swerve drivetrain simulation
-[https://github.com/4201VitruvianBots/2023SwerveSim](https://github.com/4201VitruvianBots/2023SwerveSim)
+* [https://github.com/CrossTheRoadElec/Phoenix6-Examples/tree/main/cpp/SwerveWithPathPlanner](https://github.com/CrossTheRoadElec/Phoenix6-Examples/tree/main/cpp/SwerveWithPathPlanner) - also includes drivetrain implementation, handled by Phoenix 6 library
+* [https://github.com/4201VitruvianBots/2023SwerveSim](https://github.com/4201VitruvianBots/2023SwerveSim) - Java code!!!
