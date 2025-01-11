@@ -17,6 +17,9 @@
 
 ## Useful resources
 
+### WPILib documentation
+* [`frc::sim` namespace API documentation](https://github.wpilib.org/allwpilib/docs/release/cpp/namespacefrc_1_1sim.html)
+
 ### WPILib examples
 * [ArmSimulation](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/examples/ArmSimulation)
 * [ElevatorSimulation](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/examples/ElevatorSimulation), [ElevatorExponentialSimulation](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibcExamples/src/main/cpp/examples/ElevatorExponentialSimulation) (exponential PID). 
