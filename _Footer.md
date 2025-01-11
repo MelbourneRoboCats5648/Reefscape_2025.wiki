@@ -1,5 +1,5 @@
-## WPI C++ library documentation
+### WPI C++ library documentation
 https://github.wpilib.org/allwpilib/docs/release/cpp/
 
-## Example projects
+### Example projects
 https://docs.wpilib.org/en/stable/docs/software/examples-tutorials/wpilib-examples.html
