@@ -10,7 +10,7 @@
 3. Use `WPILib: Simulate Robot Code` command to build and simulate code. `SimGUI` **should** be enabled, while `Use Real DriverStation` is optional (enable if you want to use the FRC Driver Station app to control the simulated RoboRIO)
 * Robot code will be run in debugging mode - feel free to add breakpoints and inspect the code as it runs!
 
-### Useful things in SimGUI
+## Useful things in SimGUI
 * `Hardware` menu: view details on attached hardware, e.g. motors and encoders.
 * `NetworkTables -> SmartDashboard` menu: simulated mechanisms (e.g. elevator in `ElevatorSimulation`) will be visualised here.
 * `Plot -> New Plot Window`: plot hardware attributes over time.
