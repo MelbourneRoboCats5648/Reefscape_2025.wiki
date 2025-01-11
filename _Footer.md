@@ -1,7 +1,5 @@
-# Some LIMELIGHT LINKS + CODE
+## WPI C++ library documentation
+https://github.wpilib.org/allwpilib/docs/release/cpp/
 
-https://github.com/LimelightVision/limelightlib-wpicpp/blob/main/LimelightHelpers.h
-
-Might want to download this:
-https://docs.limelightvision.io/docs/docs-limelight/getting-started/FRC/networking
-
+## Example projects
+https://docs.wpilib.org/en/stable/docs/software/examples-tutorials/wpilib-examples.html
