@@ -9,10 +9,12 @@
 |Swerve Drive|Front Right Direction|TalonFX|CAN|2|
 |Swerve Drive|Back Left Direction|TalonFX|CAN|6|
 |Swerve Drive|Back Right Direction|TalonFX|CAN|8|
-|Elevator|Second Stage Left|SparkMax|CAN|9|
-|Elevator|Second Stage Right|SparkMax|CAN|15
+|Elevator|Second Stage Left|SparkMax|CAN|21|
+|Elevator|Second Stage Right|SparkMax|CAN|22|
 |Elevator|Third Stage|SparkMax|PWM|16|
 |Arm|Elevator Arm|SparkMax|PWM|14|
+|Climb|Climb|SparkMax|CAN|20|
+
 
 |**Subsystem**|**Encoder**|**Type**|**Configuration**|**ID**|
 |-------------|-----------|--------|-----------------|------|
